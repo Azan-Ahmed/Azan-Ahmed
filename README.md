@@ -7,15 +7,15 @@ I build AI infrastructure, local-first tools, and small apps with a Bangladesh f
 
 | Project | What it does |
 |---|---|
-| [**Unified LLM Gateway**](https://github.com/Azan-Ahmed/unified-llm-gateway) | OpenAI-compatible gateway: virtual API keys with spend/rate limits, model routing with fallback, semantic cache, per-request cost analytics. |
-| [**RAG Citation Workspace**](https://github.com/Azan-Ahmed/rag-citation-workspace) | Local-first RAG over your own documents: hybrid BM25 + vector retrieval, cited answers, and a verifier that checks every quote against its source. |
-| [**LLM Eval Playground**](https://github.com/Azan-Ahmed/llm-eval-playground) | Prompt/model evaluation: datasets, parallel multi-model runs, graders (including JSON-schema), diff view, run-vs-run regression comparison. |
+| [**Unified LLM Gateway**](https://github.com/Azan-Ahmed/unified-llm-gateway) | OpenAI-compatible gateway: virtual API keys with spend/rate limits, model routing with fallback, semantic cache, per-request cost analytics. · [Live demo](https://unified-llm-gateway-yenr.onrender.com) |
+| [**RAG Citation Workspace**](https://github.com/Azan-Ahmed/rag-citation-workspace) | Local-first RAG over your own documents: hybrid BM25 + vector retrieval, cited answers, and a verifier that checks every quote against its source. · [Live demo](https://rag-citation-workspace.onrender.com) |
+| [**LLM Eval Playground**](https://github.com/Azan-Ahmed/llm-eval-playground) | Prompt/model evaluation: datasets, parallel multi-model runs, graders (including JSON-schema), diff view, run-vs-run regression comparison. · [Live demo](https://llm-eval-playground.onrender.com) |
 
 ## Bangladesh-flavoured
 
 | Project | What it does |
 |---|---|
-| [**Rajshahi Transit Tracker**](https://github.com/Azan-Ahmed/rajshahi-transit-tracker) | Departures board for the Rajshahi area with crowdsourced delay reports (outlier-rejected), an offline PWA map, and Web Push alerts. |
+| [**Rajshahi Transit Tracker**](https://github.com/Azan-Ahmed/rajshahi-transit-tracker) | Departures board for the Rajshahi area with crowdsourced delay reports (outlier-rejected), an offline PWA map, and Web Push alerts. · [Live demo](https://rajshahi-transit-tracker.onrender.com) |
 | [**ContractMind Lite**](https://github.com/Azan-Ahmed/contractmind-lite) | Bangla-first contract risk checker. · [Live demo](https://contractmind-lite.netlify.app/) |
 | [**Banglish Scam Shield**](https://github.com/Azan-Ahmed/banglish-scam-shield) | Paste a suspicious SMS/WhatsApp message (Bangla, English, or Banglish); transparent rules flag scam patterns and explain the risk in Bangla + English. · [Live demo](https://azan-ahmed.github.io/banglish-scam-shield/) |
 | [**Rickshaw Fare Negotiator**](https://github.com/Azan-Ahmed/rickshaw-fare-negotiator) | Bargaining game on real Dhaka routes — haggle the mama down without making him walk away. · [Live demo](https://azan-ahmed.github.io/rickshaw-fare-negotiator/) |
